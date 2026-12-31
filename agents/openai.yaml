@@ -1,0 +1,4 @@
+interface:
+  display_name: "videoGEO 视频制作"
+  short_description: "从作者意图和实际素材拆解分镜、校准动作与声音、生成提示词并核对成片"
+  default_prompt: "用 $video-geo 根据本次作者要求和可上传素材制作视频提示词，核对关键动作、时间和交付格式。"
